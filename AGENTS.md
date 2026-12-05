@@ -83,3 +83,7 @@ Make only changes within the authorised scope. Update the owning document first,
 Run proportionate checks that are available in the repository or environment, such as links, anchors, identifiers, mappings, Markdown structure and claim/status consistency. State which checks actually ran and their outcome; do not claim validation or enforcement by `AGENTS.md` alone.
 
 Finish with a concise account of what changed, sources and checks actually used, material limitations, and evaluations or decisions left unexecuted. Keep private evidence out of the report. Seek human direction for unresolved consequential decisions, evidence conflicts, or missing authorization.
+
+## Agentic experience
+
+For agentic memory, interruptions, decision timing and supervision, consult the [LGIR+S specification](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) and relevant Understanding pages. Check whether status, explanations and controls work for the person’s cognitive needs and whether supervision creates avoidable effort. Treat its candidate criteria as draft guidance and distinguish proposed measures from observed results.
