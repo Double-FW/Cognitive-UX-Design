@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.1.0",
+  "source_repository": "Double-FW/Cognitive-UX-Design",
+  "source_revision": "4b6190eca7a89b03f6ce13ed59683e784559004f",
+  "source_count": 14,
+  "selection": "Historical gap review, handoff/checksum records, README, AGENTS, scripts, tests, external linked material and generated exports. The discussion paper is exploratory, not an outcome validation.",
+  "sources": [
+    {
+      "id": "CUX-S001",
+      "path": "Cognitive Design Principles.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only",
+      "git_blob": "9a79558f2f247d3459a5a481130019d8bc86a780"
+    },
+    {
+      "id": "CUX-S002",
+      "path": "Cognitive_Accessibility_User_Research_and_Data_Plan.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only",
+      "git_blob": "452289163093ea861c27437198d666d397e1696d"
+    },
+    {
+      "id": "CUX-S003",
+      "path": "Cognitive_Science_Evidence_Register.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only",
+      "git_blob": "ef92557b6a67e0f2b17461a4ce9b97db97338805"
+    },
+    {
+      "id": "CUX-S004",
+      "path": "Cognitive_UX_Coverage_and_Delivery_Map.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only",
+      "git_blob": "2b3743cab4fd77a5443d9bd897fb84278458ceb9"
+    },
+    {
+      "id": "CUX-S005",
+      "path": "Cognitive_UX_Design_and_Evidence_Template.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only",
+      "git_blob": "f4946af5bdd2faeb23fe6ef91c8da18c324d5e55"
+    },
+    {
+      "id": "CUX-S006",
+      "path": "Cognitive_UX_Principles_QA_Evidence_Matrix.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only",
+      "git_blob": "70ae754b350bcd0717c7f0d2111ad3470e285052"
+    },
+    {
+      "id": "CUX-S007",
+      "path": "Familiarity_Comprehension_and_Confidence.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only",
+      "git_blob": "457ff97a8f3c2eb7e866d1abbb3d0b54cd52de15"
+    },
+    {
+      "id": "CUX-S008",
+      "path": "Interference_Source_Memory_and_Current_Context.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only",
+      "git_blob": "a41358a79f078f759a7b78940b8698ab3121d716"
+    },
+    {
+      "id": "CUX-S009",
+      "path": "Interruption_Recovery_and_Task_Continuity.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only",
+      "git_blob": "fb14616a461266c5b867b8d82b789c6912fcea1c"
+    },
+    {
+      "id": "CUX-S010",
+      "path": "Learning_Redesign_and_Returning_Users.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only",
+      "git_blob": "fbdb99a13c9568e216f6e73cedd272f330611c6b"
+    },
+    {
+      "id": "CUX-S011",
+      "path": "Prospective_Memory_and_Reliable_Memory_Aids.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only",
+      "git_blob": "b0a3edd51653b5f89d02a29c3c660545efef689f"
+    },
+    {
+      "id": "CUX-S012",
+      "path": "Vision_Memory_and_Cognitive_Screen_Reader_UX.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only",
+      "git_blob": "a84883a52a3824f2f3dc55367bcc46d2e681a661"
+    },
+    {
+      "id": "CUX-S013",
+      "path": "Warnings_Habituation_and_Notification_Management.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only",
+      "git_blob": "217677076d61d023eee099f37b0905ae7e09ead2"
+    },
+    {
+      "id": "CUX-S014",
+      "path": "Who_Carries_the_Cognitive_Work_LGIR_S.md",
+      "kind": "markdown",
+      "authority": "discussion paper",
+      "selection_role": "review_only",
+      "git_blob": "7e33456e9b9d425f6d7af7d9a68721873cddccbb"
+    }
+  ],
+  "dependency_blobs": {},
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c"
+}
