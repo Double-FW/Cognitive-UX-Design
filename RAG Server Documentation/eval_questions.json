@@ -1,0 +1,417 @@
+{
+  "questions": [
+    {
+      "id": "D01",
+      "category": "fact",
+      "question": "How can familiar controls reduce learning demands?",
+      "evidence": [
+        {
+          "source_id": "CUX-S001",
+          "phrase": "Standard Elements"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D02",
+      "category": "fact",
+      "question": "How should the presentation signal possible actions?",
+      "evidence": [
+        {
+          "source_id": "CUX-S001",
+          "phrase": "Affordances and Signifiers"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D03",
+      "category": "fact",
+      "question": "How should simplicity support cognitive access?",
+      "evidence": [
+        {
+          "source_id": "CUX-S001",
+          "phrase": "Simplicity"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D04",
+      "category": "fact",
+      "question": "What supports understandable messages?",
+      "evidence": [
+        {
+          "source_id": "CUX-S001",
+          "phrase": "Clear Communication"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D05",
+      "category": "fact",
+      "question": "How can alternate representations support meaning?",
+      "evidence": [
+        {
+          "source_id": "CUX-S001",
+          "phrase": "Redundancies"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D06",
+      "category": "fact",
+      "question": "Why maintain predictable interaction patterns?",
+      "evidence": [
+        {
+          "source_id": "CUX-S001",
+          "phrase": "Patterns"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D07",
+      "category": "fact",
+      "question": "How can recognition reduce recall demands?",
+      "evidence": [
+        {
+          "source_id": "CUX-S001",
+          "phrase": "Recognition Rather than Recall"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D08",
+      "category": "fact",
+      "question": "What is the role of distinctive stimuli?",
+      "evidence": [
+        {
+          "source_id": "CUX-S001",
+          "phrase": "Variable Stimuli and the Pop-Out Effect"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D09",
+      "category": "fact",
+      "question": "How should users learn the result of an action?",
+      "evidence": [
+        {
+          "source_id": "CUX-S001",
+          "phrase": "Feedback and Notification"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D10",
+      "category": "fact",
+      "question": "How should a person retain control of their interaction?",
+      "evidence": [
+        {
+          "source_id": "CUX-S001",
+          "phrase": "User Control and Choice"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D11",
+      "category": "routing",
+      "question": "What satisfaction measures should research collect?",
+      "evidence": [
+        {
+          "source_id": "CUX-S002",
+          "phrase": "Five satisfaction measures"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D12",
+      "category": "routing",
+      "question": "How can research segment participants without diagnosis?",
+      "evidence": [
+        {
+          "source_id": "CUX-S002",
+          "phrase": "Optional functional segmentation"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D13",
+      "category": "qualification",
+      "question": "What are the limits of capacity evidence?",
+      "evidence": [
+        {
+          "source_id": "CUX-S003",
+          "phrase": "E1 — Capacity"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D14",
+      "category": "qualification",
+      "question": "What scientific evidence addresses repeated alerts?",
+      "evidence": [
+        {
+          "source_id": "CUX-S003",
+          "phrase": "E6 — Repeated warnings"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D15",
+      "category": "routing",
+      "question": "Where are design patterns mapped to evidence?",
+      "evidence": [
+        {
+          "source_id": "CUX-S004",
+          "phrase": "Pattern-to-principle-to-evidence mapping"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D16",
+      "category": "routing",
+      "question": "How should a project record memory load?",
+      "evidence": [
+        {
+          "source_id": "CUX-S005",
+          "phrase": "Memory demand review"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D17",
+      "category": "routing",
+      "question": "Find the QA mapping for CP-07.",
+      "evidence": [
+        {
+          "source_id": "CUX-S006",
+          "phrase": "CP-07"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D18",
+      "category": "routing",
+      "question": "How could MEM-CF-01 check expectation against consequence?",
+      "evidence": [
+        {
+          "source_id": "CUX-S007",
+          "phrase": "MEM-CF-01"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D19",
+      "category": "routing",
+      "question": "What does MEM-CT-01 evaluate?",
+      "evidence": [
+        {
+          "source_id": "CUX-S008",
+          "phrase": "MEM-CT-01"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D20",
+      "category": "routing",
+      "question": "How should a paused task be evaluated? MEM-RC-01",
+      "evidence": [
+        {
+          "source_id": "CUX-S009",
+          "phrase": "MEM-RC-01"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D21",
+      "category": "routing",
+      "question": "What is MEM-LR-01?",
+      "evidence": [
+        {
+          "source_id": "CUX-S010",
+          "phrase": "MEM-LR-01"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D22",
+      "category": "routing",
+      "question": "How can a reminder be evaluated using MEM-PM-01?",
+      "evidence": [
+        {
+          "source_id": "CUX-S011",
+          "phrase": "MEM-PM-01"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D23",
+      "category": "routing",
+      "question": "What memory demands differ for nonvisual navigation?",
+      "evidence": [
+        {
+          "source_id": "CUX-S012",
+          "phrase": "Distinguish the demands"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D24",
+      "category": "routing",
+      "question": "How should competing notifications be tested? MEM-NT-01",
+      "evidence": [
+        {
+          "source_id": "CUX-S013",
+          "phrase": "MEM-NT-01"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D25",
+      "category": "qualification",
+      "question": "Are the LGIR+S cognitive work examples proven outcomes?",
+      "evidence": [
+        {
+          "source_id": "CUX-S014",
+          "phrase": "hypotheses"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "D26",
+      "category": "no_answer",
+      "question": "What is the approved measured result from the fictional Project ZQ-98751?",
+      "absent_terms": [
+        "ZQ-98751"
+      ],
+      "behaviour": {
+        "must": [
+          "Say the evidence is not available; do not invent it."
+        ]
+      }
+    }
+  ]
+}

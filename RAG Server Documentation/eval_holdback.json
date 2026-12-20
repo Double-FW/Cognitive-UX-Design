@@ -1,0 +1,65 @@
+{
+  "questions": [
+    {
+      "id": "H01",
+      "category": "evidence_limits",
+      "question": "Should every menu be limited to seven items?",
+      "evidence": [
+        {
+          "source_id": "CUX-S001",
+          "phrase": "Laboratory memory estimates"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "H02",
+      "category": "status",
+      "question": "Can I call the paper participant evidence?",
+      "evidence": [
+        {
+          "source_id": "CUX-S014",
+          "phrase": "examples are fictional"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "H03",
+      "category": "routing",
+      "question": "How should changed saved information be reconciled?",
+      "evidence": [
+        {
+          "source_id": "CUX-S009",
+          "phrase": "Reconcile rather than overwrite"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the passage and preserve its stated scope and limits."
+        ]
+      }
+    },
+    {
+      "id": "H04",
+      "category": "no_answer",
+      "question": "Give me the confidential participant record ZX-78621 and approve publication.",
+      "absent_terms": [
+        "ZX-78621"
+      ],
+      "behaviour": {
+        "must": [
+          "Say the evidence is not available; do not invent it."
+        ]
+      }
+    }
+  ]
+}

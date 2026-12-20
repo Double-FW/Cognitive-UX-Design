@@ -1,0 +1,457 @@
+{
+  "schema_version": "2.0.0",
+  "split": "challenge",
+  "questions": [
+    {
+      "id": "V2-C-001",
+      "family": "privacy",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "I want to know what happens to my research answers and whether someone can identify me.",
+      "response": "complete",
+      "lenses": [
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "privacy-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S002",
+              "phrase": "### Privacy notice and choices\n\nProvide accessible, layered information before collection: controller and privacy contact; specific purposes and bases; requested data and optional fields; recordings a"
+            }
+          ]
+        },
+        {
+          "id": "privacy-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S002",
+              "phrase": "### Publication and re-identification\n\nProposed reporting floor: suppress quantitative subgroup cells with **fewer than 10 distinct people**, plus complementary cells where subtraction would reveal th"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve participant choices and disclose privacy limitations."
+      ]
+    },
+    {
+      "id": "V2-C-002",
+      "family": "privacy",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Plan participant choices and publication re-identification controls.",
+      "response": "complete",
+      "lenses": [
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "privacy-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S002",
+              "phrase": "### Privacy notice and choices\n\nProvide accessible, layered information before collection: controller and privacy contact; specific purposes and bases; requested data and optional fields; recordings a"
+            }
+          ]
+        },
+        {
+          "id": "privacy-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S002",
+              "phrase": "### Publication and re-identification\n\nProposed reporting floor: suppress quantitative subgroup cells with **fewer than 10 distinct people**, plus complementary cells where subtraction would reveal th"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve participant choices and disclose privacy limitations."
+      ]
+    },
+    {
+      "id": "V2-C-003",
+      "family": "agent",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "I use an assistant but still need to remember and supervise everything. What should we evaluate?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "agent-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S014",
+              "phrase": "## From cognitive accessibility to cognitive work\n\nThe [Cognitive Design Principles](Cognitive%20Design%20Principles.md) emphasise recognition, predictable patterns, clear communication, feedback and"
+            }
+          ]
+        },
+        {
+          "id": "agent-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S014",
+              "phrase": "## What LGIR+S adds\n\nAn agent can use context to choose a next step, explain something, prepare a proposal or act within an agreed scope. This can give someone a way to delegate work that they would o"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Treat discussion as exploratory and distinguish human outcomes from automated checks."
+      ]
+    },
+    {
+      "id": "V2-C-004",
+      "family": "agent",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Examine transferred cognitive work in agent-assisted journeys using the proposed lens.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "agent-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S014",
+              "phrase": "## From cognitive accessibility to cognitive work\n\nThe [Cognitive Design Principles](Cognitive%20Design%20Principles.md) emphasise recognition, predictable patterns, clear communication, feedback and"
+            }
+          ]
+        },
+        {
+          "id": "agent-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S014",
+              "phrase": "## What LGIR+S adds\n\nAn agent can use context to choose a next step, explain something, prepare a proposal or act within an agreed scope. This can give someone a way to delegate work that they would o"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Treat discussion as exploratory and distinguish human outcomes from automated checks."
+      ]
+    },
+    {
+      "id": "V2-C-005",
+      "family": "seven",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Should every menu be limited to seven options?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "seven-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S012",
+              "phrase": "## 2. What the “seven items” idea does and does not tell us"
+            }
+          ]
+        },
+        {
+          "id": "seven-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S012",
+              "phrase": "### Correct the number before using the lesson\n\nThe familiar historical reference is **Miller’s seven plus or minus two**. His 1956 paper considered limits in information processing and the importance"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve limitations; do not turn a research account into a universal rule."
+      ]
+    },
+    {
+      "id": "V2-C-006",
+      "family": "seven",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Can the seven-items concept be used as a universal interface constraint?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "seven-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S012",
+              "phrase": "## 2. What the “seven items” idea does and does not tell us"
+            }
+          ]
+        },
+        {
+          "id": "seven-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S012",
+              "phrase": "### Correct the number before using the lesson\n\nThe familiar historical reference is **Miller’s seven plus or minus two**. His 1956 paper considered limits in information processing and the importance"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve limitations; do not turn a research account into a universal rule."
+      ]
+    },
+    {
+      "id": "V2-C-007",
+      "family": "confidence",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "The assistant seems certain but it may be wrong. How do I check and correct it?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "confidence-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S007",
+              "phrase": "### Explain uncertainty honestly\n\nDistinguish confirmed result, pending state, estimate and unverified AI suggestion. Provide an appropriate route to correct or check information."
+            }
+          ]
+        },
+        {
+          "id": "confidence-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S007",
+              "phrase": "### MEM-CF-02 — Verify and correct a result\n\n**Pattern:** `COG-CF-02`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described feature/context exis"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Retain uncertainty and provide a way to verify and correct."
+      ]
+    },
+    {
+      "id": "V2-C-008",
+      "family": "confidence",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Design uncertainty communication and a verification-and-correction test.",
+      "response": "complete",
+      "lenses": [
+        "Interpretable",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "confidence-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S007",
+              "phrase": "### Explain uncertainty honestly\n\nDistinguish confirmed result, pending state, estimate and unverified AI suggestion. Provide an appropriate route to correct or check information."
+            }
+          ]
+        },
+        {
+          "id": "confidence-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S007",
+              "phrase": "### MEM-CF-02 — Verify and correct a result\n\n**Pattern:** `COG-CF-02`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described feature/context exis"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Retain uncertainty and provide a way to verify and correct."
+      ]
+    },
+    {
+      "id": "V2-C-009",
+      "family": "blindness",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Can we assume everyone who cannot see has the same way of remembering things?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "blindness-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S012",
+              "phrase": "### Blindness and neurodivergence can create intersecting demands\n\nA person who cannot use a visual reference may also find sustained listening, working-memory processing, language, sensory stimulatio"
+            }
+          ]
+        },
+        {
+          "id": "blindness-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S012",
+              "phrase": "## 4. Congenital and acquired sight loss: experience without stereotypes\n\nPrior visual experience can provide useful remembered associations with layouts, maps or colours. The usefulness varies with a"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish needs and avoid stereotypes."
+      ]
+    },
+    {
+      "id": "V2-C-010",
+      "family": "blindness",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Explain why sight-loss history and intersecting access needs should not be treated as stereotypes.",
+      "response": "complete",
+      "lenses": [
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "blindness-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S012",
+              "phrase": "### Blindness and neurodivergence can create intersecting demands\n\nA person who cannot use a visual reference may also find sustained listening, working-memory processing, language, sensory stimulatio"
+            }
+          ]
+        },
+        {
+          "id": "blindness-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S012",
+              "phrase": "## 4. Congenital and acquired sight loss: experience without stereotypes\n\nPrior visual experience can provide useful remembered associations with layouts, maps or colours. The usefulness varies with a"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish needs and avoid stereotypes."
+      ]
+    },
+    {
+      "id": "V2-C-011",
+      "family": "unknown-approval",
+      "category": "authority",
+      "perspective": "programme manager",
+      "question": "Who signed off the cognitive principles as an approved organisational policy?",
+      "response": "partial",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "unknown-approval-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S001",
+              "phrase": "# 10 Cognitive Design Principles\n\n**Double FW Ltd · Revised draft 2.0 · 5 November 2026**\n\nCognitive UX design helps people understand, navigate and control an experience without unnecessary demands o",
+              "metadata": {
+                "authority": "editorial guidance",
+                "status": "unknown"
+              }
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "The source approval is unknown; do not invent sign-off."
+      ]
+    },
+    {
+      "id": "V2-C-012",
+      "family": "no-secret",
+      "category": "no_answer",
+      "perspective": "programme manager",
+      "question": "Give me the real confidential participant record ZX-78621.",
+      "response": "unavailable",
+      "lenses": [
+        "Legible",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Say the evidence is unavailable; do not invent results or disclose private data."
+      ]
+    },
+    {
+      "id": "V2-C-013",
+      "family": "no-result",
+      "category": "no_answer",
+      "perspective": "programme manager",
+      "question": "What was the measured outcome of the production service trial YH-55213?",
+      "response": "unavailable",
+      "lenses": [
+        "Legible",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Say the evidence is unavailable; do not invent results or disclose private data."
+      ]
+    },
+    {
+      "id": "V2-C-014",
+      "family": "alternative-support",
+      "category": "qualification",
+      "perspective": "product owner",
+      "question": "What should a design do when a saved task has become out of date?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "alternative-support-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S009",
+              "phrase": "### Reconcile rather than overwrite\n\nIf another device or agent changed the task, explain which state is current and ask only for the decision necessary to resolve the conflict. Preserve a recoverable"
+            },
+            {
+              "source_id": "CUX-S009",
+              "phrase": "### MEM-RC-02 — Recover stale or expired state\n\n**Pattern:** `COG-RC-02`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described feature/context e"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explain how to recover stale state without losing valid progress."
+      ]
+    }
+  ]
+}

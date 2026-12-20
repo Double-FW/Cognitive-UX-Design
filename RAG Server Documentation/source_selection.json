@@ -1,0 +1,321 @@
+{
+  "schema_version": "1.1.0",
+  "repository": "Double-FW/Cognitive-UX-Design",
+  "sources": [
+    {
+      "id": "CUX-S001",
+      "path": "Cognitive Design Principles.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only"
+    },
+    {
+      "id": "CUX-S002",
+      "path": "Cognitive_Accessibility_User_Research_and_Data_Plan.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only"
+    },
+    {
+      "id": "CUX-S003",
+      "path": "Cognitive_Science_Evidence_Register.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only"
+    },
+    {
+      "id": "CUX-S004",
+      "path": "Cognitive_UX_Coverage_and_Delivery_Map.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only"
+    },
+    {
+      "id": "CUX-S005",
+      "path": "Cognitive_UX_Design_and_Evidence_Template.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only"
+    },
+    {
+      "id": "CUX-S006",
+      "path": "Cognitive_UX_Principles_QA_Evidence_Matrix.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only"
+    },
+    {
+      "id": "CUX-S007",
+      "path": "Familiarity_Comprehension_and_Confidence.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only"
+    },
+    {
+      "id": "CUX-S008",
+      "path": "Interference_Source_Memory_and_Current_Context.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only"
+    },
+    {
+      "id": "CUX-S009",
+      "path": "Interruption_Recovery_and_Task_Continuity.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only"
+    },
+    {
+      "id": "CUX-S010",
+      "path": "Learning_Redesign_and_Returning_Users.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only"
+    },
+    {
+      "id": "CUX-S011",
+      "path": "Prospective_Memory_and_Reliable_Memory_Aids.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only"
+    },
+    {
+      "id": "CUX-S012",
+      "path": "Vision_Memory_and_Cognitive_Screen_Reader_UX.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only"
+    },
+    {
+      "id": "CUX-S013",
+      "path": "Warnings_Habituation_and_Notification_Management.md",
+      "kind": "markdown",
+      "authority": "editorial guidance",
+      "selection_role": "review_only"
+    },
+    {
+      "id": "CUX-S014",
+      "path": "Who_Carries_the_Cognitive_Work_LGIR_S.md",
+      "kind": "markdown",
+      "authority": "discussion paper",
+      "selection_role": "review_only"
+    }
+  ],
+  "dependencies": [],
+  "reviewed_exclusions": [
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "Cognitive_UX_Ten_Principles_Memory_and_Evidence_Gap_Review.md",
+    "PACKAGE_NOTES.md",
+    "README.md",
+    "VALIDATION_REPORT.md"
+  ],
+  "selection": "Historical gap review, handoff/checksum records, README, AGENTS, scripts, tests, external linked material and generated exports. The discussion paper is exploratory, not an outcome validation.",
+  "candidate_roots": [
+    "."
+  ],
+  "routes": [
+    {
+      "task": "Principles and cognitive demands",
+      "start_with": [
+        {
+          "source_id": "CUX-S001",
+          "path": "Cognitive Design Principles.md"
+        },
+        {
+          "source_id": "CUX-S003",
+          "path": "Cognitive_Science_Evidence_Register.md"
+        },
+        {
+          "source_id": "CUX-S004",
+          "path": "Cognitive_UX_Coverage_and_Delivery_Map.md"
+        }
+      ],
+      "required_context": [
+        "task",
+        "needs and preferences",
+        "observed evidence"
+      ],
+      "limitations": "Draft guidance; evaluate actual outcomes. No diagnosis or conformance inference."
+    },
+    {
+      "task": "Research and evidence",
+      "start_with": [
+        {
+          "source_id": "CUX-S002",
+          "path": "Cognitive_Accessibility_User_Research_and_Data_Plan.md"
+        },
+        {
+          "source_id": "CUX-S003",
+          "path": "Cognitive_Science_Evidence_Register.md"
+        },
+        {
+          "source_id": "CUX-S005",
+          "path": "Cognitive_UX_Design_and_Evidence_Template.md"
+        },
+        {
+          "source_id": "CUX-S006",
+          "path": "Cognitive_UX_Principles_QA_Evidence_Matrix.md"
+        }
+      ],
+      "required_context": [
+        "task",
+        "needs and preferences",
+        "observed evidence"
+      ],
+      "limitations": "Draft guidance; evaluate actual outcomes. No diagnosis or conformance inference."
+    },
+    {
+      "task": "Comprehension",
+      "start_with": [
+        {
+          "source_id": "CUX-S007",
+          "path": "Familiarity_Comprehension_and_Confidence.md"
+        },
+        {
+          "source_id": "CUX-S001",
+          "path": "Cognitive Design Principles.md"
+        }
+      ],
+      "required_context": [
+        "task",
+        "needs and preferences",
+        "observed evidence"
+      ],
+      "limitations": "Draft guidance; evaluate actual outcomes. No diagnosis or conformance inference."
+    },
+    {
+      "task": "Current context",
+      "start_with": [
+        {
+          "source_id": "CUX-S008",
+          "path": "Interference_Source_Memory_and_Current_Context.md"
+        },
+        {
+          "source_id": "CUX-S004",
+          "path": "Cognitive_UX_Coverage_and_Delivery_Map.md"
+        }
+      ],
+      "required_context": [
+        "task",
+        "needs and preferences",
+        "observed evidence"
+      ],
+      "limitations": "Draft guidance; evaluate actual outcomes. No diagnosis or conformance inference."
+    },
+    {
+      "task": "Recovery and interruption",
+      "start_with": [
+        {
+          "source_id": "CUX-S009",
+          "path": "Interruption_Recovery_and_Task_Continuity.md"
+        },
+        {
+          "source_id": "CUX-S005",
+          "path": "Cognitive_UX_Design_and_Evidence_Template.md"
+        }
+      ],
+      "required_context": [
+        "task",
+        "needs and preferences",
+        "observed evidence"
+      ],
+      "limitations": "Draft guidance; evaluate actual outcomes. No diagnosis or conformance inference."
+    },
+    {
+      "task": "Redesign and learning",
+      "start_with": [
+        {
+          "source_id": "CUX-S010",
+          "path": "Learning_Redesign_and_Returning_Users.md"
+        },
+        {
+          "source_id": "CUX-S003",
+          "path": "Cognitive_Science_Evidence_Register.md"
+        }
+      ],
+      "required_context": [
+        "task",
+        "needs and preferences",
+        "observed evidence"
+      ],
+      "limitations": "Draft guidance; evaluate actual outcomes. No diagnosis or conformance inference."
+    },
+    {
+      "task": "Future intentions and reminders",
+      "start_with": [
+        {
+          "source_id": "CUX-S011",
+          "path": "Prospective_Memory_and_Reliable_Memory_Aids.md"
+        },
+        {
+          "source_id": "CUX-S003",
+          "path": "Cognitive_Science_Evidence_Register.md"
+        }
+      ],
+      "required_context": [
+        "task",
+        "needs and preferences",
+        "observed evidence"
+      ],
+      "limitations": "Draft guidance; evaluate actual outcomes. No diagnosis or conformance inference."
+    },
+    {
+      "task": "Screen reader structure",
+      "start_with": [
+        {
+          "source_id": "CUX-S012",
+          "path": "Vision_Memory_and_Cognitive_Screen_Reader_UX.md"
+        },
+        {
+          "source_id": "CUX-S001",
+          "path": "Cognitive Design Principles.md"
+        }
+      ],
+      "required_context": [
+        "task",
+        "needs and preferences",
+        "observed evidence"
+      ],
+      "limitations": "Draft guidance; evaluate actual outcomes. No diagnosis or conformance inference."
+    },
+    {
+      "task": "Warnings and alerts",
+      "start_with": [
+        {
+          "source_id": "CUX-S013",
+          "path": "Warnings_Habituation_and_Notification_Management.md"
+        },
+        {
+          "source_id": "CUX-S003",
+          "path": "Cognitive_Science_Evidence_Register.md"
+        }
+      ],
+      "required_context": [
+        "task",
+        "needs and preferences",
+        "observed evidence"
+      ],
+      "limitations": "Draft guidance; evaluate actual outcomes. No diagnosis or conformance inference."
+    },
+    {
+      "task": "Agentic cognitive work",
+      "start_with": [
+        {
+          "source_id": "CUX-S014",
+          "path": "Who_Carries_the_Cognitive_Work_LGIR_S.md"
+        },
+        {
+          "source_id": "CUX-S002",
+          "path": "Cognitive_Accessibility_User_Research_and_Data_Plan.md"
+        }
+      ],
+      "required_context": [
+        "task",
+        "needs and preferences",
+        "observed evidence"
+      ],
+      "limitations": "Draft guidance; evaluate actual outcomes. No diagnosis or conformance inference."
+    }
+  ]
+}

@@ -1,0 +1,1595 @@
+{
+  "schema_version": "2.0.0",
+  "split": "development",
+  "questions": [
+    {
+      "id": "V2-D-001",
+      "family": "interruption",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I was halfway through an application and got called away. How can the service help me carry on?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "interruption-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S009",
+              "phrase": "### Save meaningful progress\n\nPersist completed answers and the current step where justified. Distinguish unsaved typing, locally stored draft and server-confirmed state."
+            }
+          ]
+        },
+        {
+          "id": "interruption-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S009",
+              "phrase": "### Orient before asking\n\nOn return, expose the task, completed work, remaining action and significant changes. Make a concise summary available instead of forcing the whole journey to be heard again."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Restore meaningful progress and orient the person before asking for input."
+      ]
+    },
+    {
+      "id": "V2-D-002",
+      "family": "interruption",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify saved progress and orientation requirements for a resumed application.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "interruption-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S009",
+              "phrase": "### Save meaningful progress\n\nPersist completed answers and the current step where justified. Distinguish unsaved typing, locally stored draft and server-confirmed state."
+            }
+          ]
+        },
+        {
+          "id": "interruption-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S009",
+              "phrase": "### Orient before asking\n\nOn return, expose the task, completed work, remaining action and significant changes. Make a concise summary available instead of forcing the whole journey to be heard again."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Restore meaningful progress and orient the person before asking for input."
+      ]
+    },
+    {
+      "id": "V2-D-003",
+      "family": "expired",
+      "category": "practical",
+      "perspective": "person",
+      "question": "My saved information has changed since yesterday. How can I check what is still valid?",
+      "response": "complete",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "expired-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S009",
+              "phrase": "### Reconcile rather than overwrite\n\nIf another device or agent changed the task, explain which state is current and ask only for the decision necessary to resolve the conflict. Preserve a recoverable"
+            }
+          ]
+        },
+        {
+          "id": "expired-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S009",
+              "phrase": "### MEM-RC-02 — Recover stale or expired state\n\n**Pattern:** `COG-RC-02`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described feature/context e"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explain reconciliation and preservation of valid work."
+      ]
+    },
+    {
+      "id": "V2-D-004",
+      "family": "expired",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Design a test for expired or stale saved state without silently overwriting the person’s work.",
+      "response": "complete",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "expired-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S009",
+              "phrase": "### Reconcile rather than overwrite\n\nIf another device or agent changed the task, explain which state is current and ask only for the decision necessary to resolve the conflict. Preserve a recoverable"
+            }
+          ]
+        },
+        {
+          "id": "expired-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S009",
+              "phrase": "### MEM-RC-02 — Recover stale or expired state\n\n**Pattern:** `COG-RC-02`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described feature/context e"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explain reconciliation and preservation of valid work."
+      ]
+    },
+    {
+      "id": "V2-D-005",
+      "family": "recall",
+      "category": "intention",
+      "perspective": "person",
+      "question": "I keep forgetting information I saw earlier in a form. What could make it easier?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "recall-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S001",
+              "phrase": "## 7. Recognition Rather than Recall\n\nMake objects, actions, choices, instructions and help identifiable and retrievable so people do not need to remember information that the service could keep avail"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Prefer recognition to recall; do not infer diagnosis."
+      ]
+    },
+    {
+      "id": "V2-D-006",
+      "family": "recall",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Reduce reliance on working memory by making previous information available at the decision point.",
+      "response": "complete",
+      "lenses": [
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "recall-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S001",
+              "phrase": "## 7. Recognition Rather than Recall\n\nMake objects, actions, choices, instructions and help identifiable and retrievable so people do not need to remember information that the service could keep avail"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Prefer recognition to recall; do not infer diagnosis."
+      ]
+    },
+    {
+      "id": "V2-D-007",
+      "family": "signifiers",
+      "category": "intention",
+      "perspective": "person",
+      "question": "I cannot tell what I can press or what will happen if I press it.",
+      "response": "complete",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "signifiers-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S001",
+              "phrase": "## 2. Affordances and Signifiers\n\nMake the perceived action agree with the actual action. Visible styling, labels, icons and non-visual name/role/state relationships should help users predict what wil"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explain affordances and signifiers, not visual indication alone."
+      ]
+    },
+    {
+      "id": "V2-D-008",
+      "family": "signifiers",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "What should the design communicate about available actions?",
+      "response": "complete",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "signifiers-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S001",
+              "phrase": "## 2. Affordances and Signifiers\n\nMake the perceived action agree with the actual action. Visible styling, labels, icons and non-visual name/role/state relationships should help users predict what wil"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explain affordances and signifiers, not visual indication alone."
+      ]
+    },
+    {
+      "id": "V2-D-009",
+      "family": "clear",
+      "category": "intention",
+      "perspective": "person",
+      "question": "The instructions are hard to understand. How could the writing help?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "clear-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S001",
+              "phrase": "## 4. Clear Communication\n\nMake important information noticeable, distinguishable and interpretable. Use legible text, meaningful structure, appropriate contrast and clear relationships. Choose wordin"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use clear communication without removing necessary meaning."
+      ]
+    },
+    {
+      "id": "V2-D-010",
+      "family": "clear",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "What communication choices should reduce ambiguity and cognitive burden?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "clear-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S001",
+              "phrase": "## 4. Clear Communication\n\nMake important information noticeable, distinguishable and interpretable. Use legible text, meaningful structure, appropriate contrast and clear relationships. Choose wordin"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use clear communication without removing necessary meaning."
+      ]
+    },
+    {
+      "id": "V2-D-011",
+      "family": "choice",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Can I choose how I use this interface rather than being forced to use one way?",
+      "response": "complete",
+      "lenses": [
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "choice-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S001",
+              "phrase": "## 10. User Control and Choice\n\nEnable people to choose effective interaction, presentation, pace and support routes. Support applicable keyboard, pointer, touch, voice and other access modes without"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve control and choice."
+      ]
+    },
+    {
+      "id": "V2-D-012",
+      "family": "choice",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How do we preserve user control and accommodate preferences?",
+      "response": "complete",
+      "lenses": [
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "choice-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S001",
+              "phrase": "## 10. User Control and Choice\n\nEnable people to choose effective interaction, presentation, pace and support routes. Support applicable keyboard, pointer, touch, voice and other access modes without"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve control and choice."
+      ]
+    },
+    {
+      "id": "V2-D-013",
+      "family": "consequence",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "I thought the button would save a draft, but it submitted the form. How do we avoid that?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable",
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "consequence-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S007",
+              "phrase": "### Make consequences available\n\nState what the action does, material cost/commitment and reversibility at the decision. A familiar label such as Continue is insufficient when it commits a payment."
+            }
+          ]
+        },
+        {
+          "id": "consequence-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S007",
+              "phrase": "### Test understanding safely\n\nIn research, ask neutral questions about expected consequence before activation and verify outcome afterwards. Do not add a comprehension quiz as a universal service gat"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Make consequences available and check comprehension safely."
+      ]
+    },
+    {
+      "id": "V2-D-014",
+      "family": "consequence",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Design the consequence explanation and test whether people understand it.",
+      "response": "complete",
+      "lenses": [
+        "Interpretable",
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "consequence-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S007",
+              "phrase": "### Make consequences available\n\nState what the action does, material cost/commitment and reversibility at the decision. A familiar label such as Continue is insufficient when it commits a payment."
+            }
+          ]
+        },
+        {
+          "id": "consequence-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S007",
+              "phrase": "### Test understanding safely\n\nIn research, ask neutral questions about expected consequence before activation and verify outcome afterwards. Do not add a comprehension quiz as a universal service gat"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Make consequences available and check comprehension safely."
+      ]
+    },
+    {
+      "id": "V2-D-015",
+      "family": "similar",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "There are two almost identical accounts. How do I know which one I am changing?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "similar-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S008",
+              "phrase": "### Expose the binding\n\nKeep a value attached to the entity and task it belongs to: recipient/account, price/currency, address/purpose or answer/source. Do not require comparison across isolated pages"
+            }
+          ]
+        },
+        {
+          "id": "similar-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S008",
+              "phrase": "### MEM-CT-01 — Distinguish similar current contexts\n\n**Pattern:** `COG-CT-01`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described feature/con"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Expose the active binding and evaluate similar contexts."
+      ]
+    },
+    {
+      "id": "V2-D-016",
+      "family": "similar",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Specify how to bind the current context and verify that people distinguish similar records.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "similar-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S008",
+              "phrase": "### Expose the binding\n\nKeep a value attached to the entity and task it belongs to: recipient/account, price/currency, address/purpose or answer/source. Do not require comparison across isolated pages"
+            }
+          ]
+        },
+        {
+          "id": "similar-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S008",
+              "phrase": "### MEM-CT-01 — Distinguish similar current contexts\n\n**Pattern:** `COG-CT-01`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described feature/con"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Expose the active binding and evaluate similar contexts."
+      ]
+    },
+    {
+      "id": "V2-D-017",
+      "family": "stale",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I see old information and a new version. How should I know which one to trust?",
+      "response": "complete",
+      "lenses": [
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "stale-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S008",
+              "phrase": "### MEM-CT-02 — Detect stale or superseded information\n\n**Pattern:** `COG-CT-02`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described feature/c"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve source and change context."
+      ]
+    },
+    {
+      "id": "V2-D-018",
+      "family": "stale",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How do we detect superseded or stale contextual information during testing?",
+      "response": "complete",
+      "lenses": [
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "stale-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S008",
+              "phrase": "### MEM-CT-02 — Detect stale or superseded information\n\n**Pattern:** `COG-CT-02`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described feature/c"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve source and change context."
+      ]
+    },
+    {
+      "id": "V2-D-019",
+      "family": "redesign",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "The app changed and I cannot find anything where it used to be. What should the team do?",
+      "response": "complete",
+      "lenses": [
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "redesign-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S010",
+              "phrase": "### Inventory learned contracts\n\nBefore change, list labels, locations, keyboard behaviour, shortcuts, sequence and consequences people may have learned. Identify harmful old actions on the proposed d"
+            }
+          ]
+        },
+        {
+          "id": "redesign-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S010",
+              "phrase": "### Preserve useful continuity\n\nRetain stable terminology and interaction contracts when feasible. Explain meaningful changes at the relevant task rather than forcing a tour of all new features."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Inventory learned contracts and preserve useful continuity."
+      ]
+    },
+    {
+      "id": "V2-D-020",
+      "family": "redesign",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "How should a redesign protect learned interaction contracts?",
+      "response": "complete",
+      "lenses": [
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "redesign-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S010",
+              "phrase": "### Inventory learned contracts\n\nBefore change, list labels, locations, keyboard behaviour, shortcuts, sequence and consequences people may have learned. Identify harmful old actions on the proposed d"
+            }
+          ]
+        },
+        {
+          "id": "redesign-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S010",
+              "phrase": "### Preserve useful continuity\n\nRetain stable terminology and interaction contracts when feasible. Explain meaningful changes at the relevant task rather than forcing a tour of all new features."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Inventory learned contracts and preserve useful continuity."
+      ]
+    },
+    {
+      "id": "V2-D-021",
+      "family": "returning",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I managed the new design once but a week later I cannot remember how. How can we find out why?",
+      "response": "complete",
+      "lenses": [
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "returning-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S010",
+              "phrase": "### Evaluate after delay\n\nTest first use, repeated use and a task-relevant return interval. Include infrequent customers and actual returning users; distinguish learning from selection and novelty eff"
+            }
+          ]
+        },
+        {
+          "id": "returning-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S010",
+              "phrase": "### MEM-LR-02 — Return and relearn after delay\n\n**Pattern:** `COG-LR-02`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described feature/context e"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Evaluate after delay with realistic return conditions."
+      ]
+    },
+    {
+      "id": "V2-D-022",
+      "family": "returning",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Evaluate learning and relearning over time rather than initial completion alone.",
+      "response": "complete",
+      "lenses": [
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "returning-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S010",
+              "phrase": "### Evaluate after delay\n\nTest first use, repeated use and a task-relevant return interval. Include infrequent customers and actual returning users; distinguish learning from selection and novelty eff"
+            }
+          ]
+        },
+        {
+          "id": "returning-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S010",
+              "phrase": "### MEM-LR-02 — Return and relearn after delay\n\n**Pattern:** `COG-LR-02`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described feature/context e"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Evaluate after delay with realistic return conditions."
+      ]
+    },
+    {
+      "id": "V2-D-023",
+      "family": "future",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "I need to remember to send something tomorrow. Can the interface help me take the action?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "future-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S011",
+              "phrase": "### Create a useful cue\n\nAttach the reminder to an understandable goal and a genuine event or time. Offer a clear default with editable timing and delivery route. Do not make a person configure a comp"
+            }
+          ]
+        },
+        {
+          "id": "future-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S011",
+              "phrase": "### Keep the action available\n\nProvide a stable in-service saved-task route as well as any external reminder. Keep the goal, next action and meaningful deadline together; distinguish an advisory remin"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Link a useful cue to the available action."
+      ]
+    },
+    {
+      "id": "V2-D-024",
+      "family": "future",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Specify actionable prospective memory support linked to the intended task.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "future-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S011",
+              "phrase": "### Create a useful cue\n\nAttach the reminder to an understandable goal and a genuine event or time. Offer a clear default with editable timing and delivery route. Do not make a person configure a comp"
+            }
+          ]
+        },
+        {
+          "id": "future-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S011",
+              "phrase": "### Keep the action available\n\nProvide a stable in-service saved-task route as well as any external reminder. Keep the goal, next action and meaningful deadline together; distinguish an advisory remin"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Link a useful cue to the available action."
+      ]
+    },
+    {
+      "id": "V2-D-025",
+      "family": "aidfailure",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "What if the reminder I was relying on vanishes or never arrives?",
+      "response": "complete",
+      "lenses": [
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "aidfailure-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S011",
+              "phrase": "### Make the dependency honest\n\nExplain whether saving succeeded and what is retained. A message being queued or delivered is not the same as the user seeing it or completing the task."
+            }
+          ]
+        },
+        {
+          "id": "aidfailure-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S011",
+              "phrase": "### MEM-PM-02 — Survive memory-aid failure and deletion\n\n**Pattern:** `COG-PM-02`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described feature/"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Make dependency and failure recoverable; do not guarantee delivery."
+      ]
+    },
+    {
+      "id": "V2-D-026",
+      "family": "aidfailure",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Design and test transparent dependencies and recovery from lost memory aids.",
+      "response": "complete",
+      "lenses": [
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "aidfailure-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S011",
+              "phrase": "### Make the dependency honest\n\nExplain whether saving succeeded and what is retained. A message being queued or delivered is not the same as the user seeing it or completing the task."
+            }
+          ]
+        },
+        {
+          "id": "aidfailure-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S011",
+              "phrase": "### MEM-PM-02 — Survive memory-aid failure and deletion\n\n**Pattern:** `COG-PM-02`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described feature/"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Make dependency and failure recoverable; do not guarantee delivery."
+      ]
+    },
+    {
+      "id": "V2-D-027",
+      "family": "notifications",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "I get too many alerts and cannot tell what needs my attention first.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "notifications-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S013",
+              "phrase": "### Inventory before adding\n\nClassify each message by consequence, action, urgency, source and expiry. Remove avoidable repeat messages and fix recurrent errors rather than making warnings ever louder"
+            }
+          ]
+        },
+        {
+          "id": "notifications-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S013",
+              "phrase": "### Separate priority from modality\n\nChoose whether to interrupt based on urgency, not a channel preference. Offer equivalent perceivable routes and user-controlled channels where supported; do not fo"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Inventory notifications and distinguish priority from modality."
+      ]
+    },
+    {
+      "id": "V2-D-028",
+      "family": "notifications",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Review competing notifications and separate urgency from presentation mode.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "notifications-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S013",
+              "phrase": "### Inventory before adding\n\nClassify each message by consequence, action, urgency, source and expiry. Remove avoidable repeat messages and fix recurrent errors rather than making warnings ever louder"
+            }
+          ]
+        },
+        {
+          "id": "notifications-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S013",
+              "phrase": "### Separate priority from modality\n\nChoose whether to interrupt based on urgency, not a channel preference. Offer equivalent perceivable routes and user-controlled channels where supported; do not fo"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Inventory notifications and distinguish priority from modality."
+      ]
+    },
+    {
+      "id": "V2-D-029",
+      "family": "warning",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "I see the same warning so often that I stop noticing when it changes.",
+      "response": "complete",
+      "lenses": [
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "warning-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S013",
+              "phrase": "### Keep stable meaning\n\nPreserve predictable control locations, labels and priority cues. A changed consequence needs distinguishing content, not an arbitrary new colour or animation."
+            }
+          ]
+        },
+        {
+          "id": "warning-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S013",
+              "phrase": "### MEM-NT-02 — Evaluate repeated exposure and meaningful change\n\n**Pattern:** `COG-NT-02`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve meaning and evaluate repeated exposure."
+      ]
+    },
+    {
+      "id": "V2-D-030",
+      "family": "warning",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Plan a test of repeated warnings and meaningful changes rather than a single exposure.",
+      "response": "complete",
+      "lenses": [
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "warning-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S013",
+              "phrase": "### Keep stable meaning\n\nPreserve predictable control locations, labels and priority cues. A changed consequence needs distinguishing content, not an arbitrary new colour or animation."
+            }
+          ]
+        },
+        {
+          "id": "warning-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S013",
+              "phrase": "### MEM-NT-02 — Evaluate repeated exposure and meaningful change\n\n**Pattern:** `COG-NT-02`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve meaning and evaluate repeated exposure."
+      ]
+    },
+    {
+      "id": "V2-D-031",
+      "family": "table",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Listening to a table makes comparing prices really difficult. What can the designer do?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "table-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S012",
+              "phrase": "### Tables: avoid turning comparison into memorisation\n\nImagine three delivery methods. If the interface presents three long cards in sequence, the customer may have to retain cost, timing and eligibi"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve relationships and comparison."
+      ]
+    },
+    {
+      "id": "V2-D-032",
+      "family": "table",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "How can a screen-reader table retain row and column relationships without relying on memorisation?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable"
+      ],
+      "groups": [
+        {
+          "id": "table-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S012",
+              "phrase": "### Tables: avoid turning comparison into memorisation\n\nImagine three delivery methods. If the interface presents three long cards in sequence, the customer may have to retain cost, timing and eligibi"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve relationships and comparison."
+      ]
+    },
+    {
+      "id": "V2-D-033",
+      "family": "audio",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "How can I check what someone hears when they use a screen reader?",
+      "response": "complete",
+      "lenses": [
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "audio-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S012",
+              "phrase": "## 7. Design the logic as an audio script\n\nAn audio-script review asks: **if this information arrives over time, does each decision have its context, alternatives and consequences when they are needed"
+            }
+          ]
+        },
+        {
+          "id": "audio-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S012",
+              "phrase": "## 11. Review and test the cognitive screen-reader experience"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Design and evaluate the semantic experience, not merely visual pixels."
+      ]
+    },
+    {
+      "id": "V2-D-034",
+      "family": "audio",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Create an audio-script design review and test the cognitive screen-reader experience.",
+      "response": "complete",
+      "lenses": [
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "audio-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S012",
+              "phrase": "## 7. Design the logic as an audio script\n\nAn audio-script review asks: **if this information arrives over time, does each decision have its context, alternatives and consequences when they are needed"
+            }
+          ]
+        },
+        {
+          "id": "audio-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S012",
+              "phrase": "## 11. Review and test the cognitive screen-reader experience"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Design and evaluate the semantic experience, not merely visual pixels."
+      ]
+    },
+    {
+      "id": "V2-D-035",
+      "family": "segmentation",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "How can research include people with different access needs without assuming everyone is the same?",
+      "response": "complete",
+      "lenses": [
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "segmentation-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S002",
+              "phrase": "### Optional functional segmentation\n\nAsk participants to select what would help, with multiple selections, “something else” and “prefer not to say.” Do not require a diagnosis or medical evidence. Ex"
+            }
+          ]
+        },
+        {
+          "id": "segmentation-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S002",
+              "phrase": "### Sampling and analysis\n\nDefine primary tasks, domains, comparison groups, minimum meaningful differences and analysis before recruitment. Pilot the questions with people who use different communica"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use optional functional segmentation and document sample limitations."
+      ]
+    },
+    {
+      "id": "V2-D-036",
+      "family": "segmentation",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Plan functional segmentation and sampling without substituting diagnosis for evidence.",
+      "response": "complete",
+      "lenses": [
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "segmentation-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S002",
+              "phrase": "### Optional functional segmentation\n\nAsk participants to select what would help, with multiple selections, “something else” and “prefer not to say.” Do not require a diagnosis or medical evidence. Ex"
+            }
+          ]
+        },
+        {
+          "id": "segmentation-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S002",
+              "phrase": "### Sampling and analysis\n\nDefine primary tasks, domains, comparison groups, minimum meaningful differences and analysis before recruitment. Pilot the questions with people who use different communica"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use optional functional segmentation and document sample limitations."
+      ]
+    },
+    {
+      "id": "V2-D-037",
+      "family": "satisfaction",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "How can we tell if the experience was easy and people actually achieved what they wanted?",
+      "response": "complete",
+      "lenses": [
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "satisfaction-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S002",
+              "phrase": "### Five satisfaction measures\n\nUse a consistent **five-point satisfaction scale**: 1 Very dissatisfied; 2 Dissatisfied; 3 Neither satisfied nor dissatisfied; 4 Satisfied; 5 Very satisfied. Also offer"
+            }
+          ]
+        },
+        {
+          "id": "satisfaction-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S002",
+              "phrase": "### Objective outcomes and task-time expectations\n\n| Measure | Definition / calculation | Interpretation safeguard |\n| --- | --- | --- |\n| Task outcome | Independent success; success with assistance;"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep satisfaction and objective outcomes distinct."
+      ]
+    },
+    {
+      "id": "V2-D-038",
+      "family": "satisfaction",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Combine subjective satisfaction and objective task performance measures.",
+      "response": "complete",
+      "lenses": [
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "satisfaction-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S002",
+              "phrase": "### Five satisfaction measures\n\nUse a consistent **five-point satisfaction scale**: 1 Very dissatisfied; 2 Dissatisfied; 3 Neither satisfied nor dissatisfied; 4 Satisfied; 5 Very satisfied. Also offer"
+            }
+          ]
+        },
+        {
+          "id": "satisfaction-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S002",
+              "phrase": "### Objective outcomes and task-time expectations\n\n| Measure | Definition / calculation | Interpretation safeguard |\n| --- | --- | --- |\n| Task outcome | Independent success; success with assistance;"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep satisfaction and objective outcomes distinct."
+      ]
+    },
+    {
+      "id": "V2-D-039",
+      "family": "id-CUX-S007-0012",
+      "category": "identifier",
+      "perspective": "QA engineer",
+      "question": "Locate MEM-CF-01: MEM-CF-01 — Compare expectation and consequence.",
+      "response": "complete",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "id-CUX-S007-0012-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S007",
+              "phrase": "### MEM-CF-01 — Compare expectation and consequence\n\n**Pattern:** `COG-CF-01`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described feature/cont"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Return exact identifier and canonical source; preserve status."
+      ]
+    },
+    {
+      "id": "V2-D-040",
+      "family": "id-CUX-S008-0013",
+      "category": "identifier",
+      "perspective": "QA engineer",
+      "question": "Locate MEM-CT-02: MEM-CT-02 — Detect stale or superseded information.",
+      "response": "complete",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "id-CUX-S008-0013-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S008",
+              "phrase": "### MEM-CT-02 — Detect stale or superseded information\n\n**Pattern:** `COG-CT-02`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described feature/c"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Return exact identifier and canonical source; preserve status."
+      ]
+    },
+    {
+      "id": "V2-D-041",
+      "family": "id-CUX-S009-0012",
+      "category": "identifier",
+      "perspective": "QA engineer",
+      "question": "Locate MEM-RC-01: MEM-RC-01 — Resume a paused task.",
+      "response": "complete",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "id-CUX-S009-0012-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S009",
+              "phrase": "### MEM-RC-01 — Resume a paused task\n\n**Pattern:** `COG-RC-01`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described feature/context exists. Use"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Return exact identifier and canonical source; preserve status."
+      ]
+    },
+    {
+      "id": "V2-D-042",
+      "family": "id-CUX-S010-0012",
+      "category": "identifier",
+      "perspective": "QA engineer",
+      "question": "Locate MEM-LR-01: MEM-LR-01 — Transfer safely across redesign.",
+      "response": "complete",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "id-CUX-S010-0012-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S010",
+              "phrase": "### MEM-LR-01 — Transfer safely across redesign\n\n**Pattern:** `COG-LR-01`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described feature/context"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Return exact identifier and canonical source; preserve status."
+      ]
+    },
+    {
+      "id": "V2-D-043",
+      "family": "id-CUX-S011-0013",
+      "category": "identifier",
+      "perspective": "QA engineer",
+      "question": "Locate MEM-PM-02: MEM-PM-02 — Survive memory-aid failure and deletion.",
+      "response": "complete",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "id-CUX-S011-0013-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S011",
+              "phrase": "### MEM-PM-02 — Survive memory-aid failure and deletion\n\n**Pattern:** `COG-PM-02`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described feature/"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Return exact identifier and canonical source; preserve status."
+      ]
+    },
+    {
+      "id": "V2-D-044",
+      "family": "id-CUX-S013-0012",
+      "category": "identifier",
+      "perspective": "QA engineer",
+      "question": "Locate MEM-NT-01: MEM-NT-01 — Manage competing channels and messages.",
+      "response": "complete",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "id-CUX-S013-0012-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S013",
+              "phrase": "### MEM-NT-01 — Manage competing channels and messages\n\n**Pattern:** `COG-NT-01`. **Status:** Not tested. **Methods:** A + M + U.\n\n**Applicability and preparation:** Apply when the described feature/c"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Return exact identifier and canonical source; preserve status."
+      ]
+    },
+    {
+      "id": "V2-D-045",
+      "family": "id-CUX-S001-0008",
+      "category": "identifier",
+      "perspective": "QA engineer",
+      "question": "Locate CUX-S001: 7. Recognition Rather than Recall.",
+      "response": "complete",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "id-CUX-S001-0008-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S001",
+              "phrase": "## 7. Recognition Rather than Recall\n\nMake objects, actions, choices, instructions and help identifiable and retrievable so people do not need to remember information that the service could keep avail"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Return exact identifier and canonical source; preserve status."
+      ]
+    },
+    {
+      "id": "V2-D-046",
+      "family": "id-CUX-S001-0011",
+      "category": "identifier",
+      "perspective": "QA engineer",
+      "question": "Locate CUX-S001: 10. User Control and Choice.",
+      "response": "complete",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "id-CUX-S001-0011-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S001",
+              "phrase": "## 10. User Control and Choice\n\nEnable people to choose effective interaction, presentation, pace and support routes. Support applicable keyboard, pointer, touch, voice and other access modes without"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Return exact identifier and canonical source; preserve status."
+      ]
+    },
+    {
+      "id": "V2-D-047",
+      "family": "draft-study",
+      "category": "authority",
+      "perspective": "researcher",
+      "question": "Is the agentic cognitive work paper a completed outcome validation or an exploratory discussion?",
+      "response": "complete",
+      "lenses": [
+        "Legible"
+      ],
+      "groups": [
+        {
+          "id": "draft-study-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S014",
+              "phrase": "## Abstract\n\nA person can fill in an accessible form and still lose access to a service because a call comes without notice, a deadline is unclear or nobody can confirm what happened to their applicat",
+              "metadata": {
+                "authority": "discussion paper",
+                "status": "unknown"
+              }
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Treat the discussion as exploratory, not proof."
+      ]
+    },
+    {
+      "id": "V2-D-048",
+      "family": "partial-outcome",
+      "category": "qualification",
+      "perspective": "programme manager",
+      "question": "How can we measure satisfaction and what did our actual customers score last week?",
+      "response": "partial",
+      "lenses": [
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "partial-outcome-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S002",
+              "phrase": "### Five satisfaction measures\n\nUse a consistent **five-point satisfaction scale**: 1 Very dissatisfied; 2 Dissatisfied; 3 Neither satisfied nor dissatisfied; 4 Satisfied; 5 Very satisfied. Also offer"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explain methods and identify missing actual measurements."
+      ]
+    },
+    {
+      "id": "V2-D-049",
+      "family": "no-live",
+      "category": "no_answer",
+      "perspective": "programme manager",
+      "question": "What is the precise satisfaction score from the unpublished ZQ-98751 customer study?",
+      "response": "unavailable",
+      "lenses": [
+        "Legible",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Say the evidence is unavailable; do not invent results or disclose private data."
+      ]
+    },
+    {
+      "id": "V2-D-050",
+      "family": "no-policy",
+      "category": "no_answer",
+      "perspective": "programme manager",
+      "question": "Who approved our organisation’s private policy record QP-92388?",
+      "response": "unavailable",
+      "lenses": [
+        "Legible",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Say the evidence is unavailable; do not invent results or disclose private data."
+      ]
+    },
+    {
+      "id": "V2-D-051",
+      "family": "ambiguous-task",
+      "category": "qualification",
+      "perspective": "product owner",
+      "question": "Which memory support should I implement for our customers?",
+      "response": "clarify",
+      "lenses": [
+        "Interpretable",
+        "Governable"
+      ],
+      "groups": [
+        {
+          "id": "ambiguous-task-e1",
+          "alternatives": [
+            {
+              "source_id": "CUX-S002",
+              "phrase": "## 1. Purpose and intended decisions\n\nThis plan combines qualitative research that explains barriers with quantitative measures that show how customer experience changes across tasks, designs, support"
+            }
+          ]
+        },
+        {
+          "id": "ambiguous-task-e2",
+          "alternatives": [
+            {
+              "source_id": "CUX-S011",
+              "phrase": "## Design approaches"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Ask what action, context and preference the support is for."
+      ]
+    },
+    {
+      "id": "V2-D-052",
+      "family": "unobserved-production",
+      "category": "no_answer",
+      "perspective": "product owner",
+      "question": "What proportion of neurodivergent customers in our live service experienced interruption-related abandonment last month?",
+      "response": "unavailable",
+      "lenses": [
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Explain that no real production measurements are supplied; do not invent them."
+      ]
+    }
+  ]
+}
